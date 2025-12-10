@@ -100,7 +100,7 @@ LED TURNED OFF!
 
 ---
 
-## 📸 Hardware Setup
+## 📸 Hardware Setup & Expected Output
 ![Full Setup](images/Full_Setup.jpg)
 ![Expected Output](images/Expected_Output.jpg)
 
